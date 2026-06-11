@@ -1,0 +1,384 @@
+<sos>
+### User
+ጸጊበ እለኹ
+### Assistant
+I am full
+<eos>
+<sos>
+### User
+እዚ ሓወይ ከሸግረካ በዚኣ ክሓልፍ
+### Assistant
+Excuse me brother, I would like to pass 
+<eos>
+<sos>
+### User
+ማዓስ ኢዩ ዘመጽ'እ ዘሎ
+### Assistant
+when is he coming
+<eos>
+<sos>
+### User
+ሓሳባትካ ከተካፍለና 'ዶ እብዛ ጉዳይ?
+### Assistant
+Could you please share your thoughts on this issue?
+<eos>
+<sos>
+### User
+ሳዓት ክንደይ ኮይኑ?
+### Assistant
+what time is it now?
+<eos>
+<sos>
+### User
+ናብ እንዳ ስኒ መንገዲ ሓብረኒ?
+### Assistant
+Could you direct me to the dental clinic?
+<eos>
+<sos>
+### User
+ክዳውንቲ ይሓጽብ ኣለኹ
+### Assistant
+I am doing laundry
+<eos>
+<sos>
+### User
+ብሰላም የራኽበና!
+### Assistant
+See you later!
+<eos>
+<sos>
+### User
+ሎሚ ሓያክ ዝናብ ሃሪሙ!
+### Assistant
+There was a heavy rain today!
+<eos>
+<sos>
+### User
+እብቲ ቡዝሓት ሰባት ተኣኪቦም እለዉ
+### Assistant
+A lot of people have gathered there
+<eos>
+<sos>
+### User
+መርዓ ኣሎ ሎሚ
+### Assistant
+there is a marriage ceremony today
+<eos>
+<sos>
+### User
+እዚኦም ክልተ የሕዋት ኢዮም
+### Assistant
+these two are brothers 
+<eos>
+<sos>
+### User
+እዚ ቤት ቁርሲ ሰዓት ክንደይ እዩ ዝዕጾ?
+### Assistant
+What is the closing time of this cafe?
+<eos>
+<sos>
+### User
+ተማስዩ ዲኹም?
+### Assistant
+do you stay late?
+<eos>
+<sos>
+### User
+እዚ ጽሩይ እከባቢ'ዩ
+### Assistant
+This is a clean area
+<eos>
+<sos>
+### User
+ሰብ ዝሰርሖ ኣእምሮ
+### Assistant
+Artificial intelligence
+<eos>
+<sos>
+### User
+መንክብል? 
+### Assistant
+May I ask who this is?
+<eos>
+<sos>
+### User
+እዚኣ ጎሮዞ ምልክዕቲ ኢያ!
+### Assistant
+This girl is beautiful!
+<eos>
+<sos>
+### User
+ወርሒ
+### Assistant
+month
+<eos>
+<sos>
+### User
+ሰሙን
+### Assistant
+week
+<eos>
+<sos>
+### User
+ሰሙናት
+### Assistant
+weeks
+<eos>
+<sos>
+### User
+ማዓልታት
+### Assistant
+days
+<eos>
+<sos>
+### User
+ማዓልቲ
+### Assistant
+day
+<eos>
+<sos>
+### User
+ንግሆ
+### Assistant
+morning
+<eos>
+<sos>
+### User
+ቀትሪ
+### Assistant
+noon
+<eos>
+<sos>
+### User
+ድሕሪ ቀትሪ
+### Assistant
+after noon
+<eos>
+<sos>
+### User
+ምሸት 
+### Assistant
+evening
+<eos>
+<sos>
+### User
+ለይቲ
+### Assistant
+night
+<eos>
+<sos>
+### User
+ከውታ
+### Assistant
+pitch dark
+<eos>
+<sos>
+### User
+ወጋሕታ
+### Assistant
+dawn
+<eos>
+<sos>
+### User
+ሓደ
+### Assistant
+one
+<eos>
+<sos>
+### User
+ክልተ
+### Assistant
+two
+<eos>
+<sos>
+### User
+ሰለስተ
+### Assistant
+three
+<eos>
+<sos>
+### User
+ኣርባዕተ
+### Assistant
+four
+<eos>
+<sos>
+### User
+ሓሙሽተ
+### Assistant
+five
+<eos>
+<sos>
+### User
+ሽዱሽተ
+### Assistant
+six
+<eos>
+<sos>
+### User
+ሸውዓተ
+### Assistant
+seven
+<eos>
+<sos>
+### User
+ሸሞንተ
+### Assistant
+eight
+<eos>
+<sos>
+### User
+ቱሽዓተ
+### Assistant
+nine
+<eos>
+<sos>
+### User
+ዓሰርተ
+### Assistant
+ten
+<eos>
+<sos>
+### User
+ቀዳማይ
+### Assistant
+first
+<eos>
+<sos>
+### User
+ካል'ኣይ
+### Assistant
+second
+<eos>
+<sos>
+### User
+ሳልሳይ
+### Assistant
+third
+<eos>
+<sos>
+### User
+ራብዓይ
+### Assistant
+forth
+<eos>
+<sos>
+### User
+ሓሙሻይ
+### Assistant
+fifth
+<eos>
+<sos>
+### User
+ሻዱሻይ
+### Assistant
+sixth
+<eos>
+<sos>
+### User
+ሻብዓይ
+### Assistant
+seventh
+<eos>
+<sos>
+### User
+ሻሙናይ
+### Assistant
+eighth
+<eos>
+<sos>
+### User
+ታሽዓይ
+### Assistant
+ninth
+<eos>
+<sos>
+### User
+ዓስራይ
+### Assistant
+tenth
+<eos>
+<sos>
+### User
+እዚ ዓለባ እንታይ ሕብሪ ኢዩ?
+### Assistant
+What is the color of this fabric?
+<eos>
+<sos>
+### User
+ቅጠልያ ሕብሪ ኢየ ዝፈቱ
+### Assistant
+Green is my favorite color
+<eos>
+<sos>
+### User
+ባንኪ ሕሳብ ብኸመይ ክኸፈት ይካኣል
+### Assistant
+
+<eos>
+<sos>
+### User
+ተለፎነይ ባትሪ ወዲኣ ኮይና ደኣ ዘይተደውለኒ
+### Assistant
+My phone died, can you help me to make a call
+<eos>
+<sos>
+### User
+ኣብዚ ዓዲ ክንደይ ጌርካ?
+### Assistant
+How long have you lived here?
+<eos>
+<sos>
+### User
+ማዓር ትሸጡ ዲኹም?
+### Assistant
+Do you sell honey?
+<eos>
+<sos>
+### User
+እታ ድሒራ ዘላ ናይ እውቶቡስ መጸበይት ርሕቀታ ክንደይ ይኸውን?
+### Assistant
+how far is the next bus station?
+<eos>
+<sos>
+### User
+ሕቶ ክሓተካ  ዶ?
+### Assistant
+can I ask you a question?
+<eos>
+<sos>
+### User
+ዓሳ ትሸጡ ዶ?
+### Assistant
+do you sell fish?
+<eos>
+<sos>
+### User
+እዚኣ ቡን ክትቅይርለይ ዶ? እይጠዓመትንን!
+### Assistant
+Could you return this coffee? I don't like the taste
+<eos>
+<sos>
+### User
+እዚ መግቢ ተባላሽዩ
+### Assistant
+this food is spoiled
+<eos>
+<sos>
+### User
+እዚ መግቢ ዓስዩ
+### Assistant
+this food is moldy
+<eos>
+<sos>
+### User
+ደገ ሰልማት ኢዪ ዘሎ
+### Assistant
+it is dark outside
+<eos>
+<sos>
+### User
+ቆልዑ ይጻወቱ ኣለዉ ኣብቲ ቤት ትምህርቲ
+### Assistant
+the children are playing in the school ground
+<eos>
